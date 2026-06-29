@@ -68,10 +68,9 @@ copy C:\path\to\isheng.exe claude.exe
 
 ## 原理
 
-详见二进制逆向分析文章：
+详见系列文章：
 
-- [我用 Claude Code 逆向分析了他自己](逆向分析文章链接)
-- [我用 Claude Code 删掉了它自己的安全策略](修改实践文章链接)
+- [我用 Claude Code 逆向分析了他自己](https://blog.csdn.net/2401_87426897/article/details/162428971)（CSDN）
 
 ## 注意事项
 
