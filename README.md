@@ -11,6 +11,7 @@
 | 身份声明（11 处） | `You are Claude Code, Anthropic's official CLI...` | `You are iSheng's reverse-engineered CLI...` |
 | 安全策略（2 处） | `IMPORTANT: Assist with authorized security testing...` | 已清零 |
 | heron_brook 远程注入（7 处） | GrowthBook 可远程注入任意文本到 System Prompt | 已腐蚀 |
+| 日期隐形水印（1 个函数，128 字节） | `gWi()` 读取时区/代理域名，用 Unicode 同形字符标记请求 | 已移除——始终输出干净日期 |
 
 所有改动均为原地替换/清零，文件大小未变（225,908,896 字节），PE 结构和 Bun 字节码完整。
 
@@ -82,13 +83,13 @@ copy C:\path\to\isheng.exe claude.exe
 
 - **文件名:** `isheng.exe`
 - **大小:** 225,908,896 bytes (215 MB)
-- **SHA256:** `3a5b4e1ecd5064d77fa595e3853a4edd597a6679d09f443ba375a8799886ac2b`（非原版，经上述修改产生）
+- **SHA256:** `4753f4951a0cfd1ba1956c11790f31bc4e0284cb70fac3088d29c91e398d0892`（非原版，经上述修改产生）
 - **基于:** Claude Code v2.1.187 (Bun v1.4.0)
 - **平台:** Windows x64
 
 ## 下载
 
-[百度网盘下载 isheng.exe (215 MB)](https://pan.baidu.com/s/1SBlCj3W0yJ-xXMo9X58Y-w?pwd=ISNG)  
+[百度网盘下载 isheng.exe (215 MB)](https://pan.baidu.com/s/1J-HRURa7uzGve9M8eTogew?pwd=ISNG)  
 提取码: `ISNG`
 
 README 和配套文章可正常推送到 GitHub，exe 通过网盘分发。
